@@ -1,17 +1,28 @@
----
-: `CONTRIBUTING.md`
-
-```markdown
 # Contributing to The L-Exponential Model
 
-We welcome global independent researchers, heterodox economists, blockchain developers, and system engineers to collaborate on developing this framework from scarcity to absolute abundance.
+We welcome independent researchers, heterodox economists, software developers,
+and system engineers who want to examine or improve this framework.
 
-## How to Contribute
-1. **Review Foundations:** Read `ECONOMIC-THEORY.md` and `WHITEPAPER.md` before making architectural proposals.
-2. **Submit Issues:** Report mathematical anomalies, simulation calibration improvements, or systemic edge cases via the Issues tab.
-3. **Pull Requests:** * Fork the repository.
-   * Create a feature branch reflecting specific optimization nodes (e.g., `feature/optimize-sync-function`).
-   * Submit a PR detailing the physical or algorithmic impact of your change.
+## How to contribute
 
-## Academic and Open-Access Integrity
-By contributing to this repository, you agree that your work will be permanently bound under the **Creative Commons CC BY-NC-SA** license framework to prevent commercial capture and ensure free access for all humanity.
+1. Read `ECONOMIC-THEORY.md`, `WHITEPAPER.md`, and the relevant component
+   documentation before proposing an architectural change.
+2. Use issues for mathematical anomalies, calibration questions, evidence gaps,
+   and bounded implementation proposals.
+3. Submit a focused pull request from a feature branch and explain the physical,
+   evidential, or algorithmic effect claimed by the change.
+4. Separate observed evidence, declarations, inference, and unknowns. Do not
+   present repository activity or code quantity as automatic proof of originality
+   or value.
+
+## Licensing and sign-off
+
+Unless a path declares an explicit exception, documentation follows CC
+BY-NC-SA 4.0 and code follows PolyForm Noncommercial 1.0.0 as described in the
+root `LICENSE`.
+
+The `prototypes/pq-bits-label/` directory is an explicit open-license exception:
+Apache-2.0 for code, CC BY 4.0 for documentation, and CC0 1.0 for
+synthetic/generated demo data. Contributions to that directory follow its
+`CONTRIBUTING.md`, `REUSE.toml`, and Developer Certificate of Origin sign-off
+rule.

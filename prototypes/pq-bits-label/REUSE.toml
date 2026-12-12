@@ -1,0 +1,32 @@
+version = 1
+
+[[annotations]]
+path = ["pqlabel.py", "make_examples.py", "pqbits_git_spike.py", "make_git_spike_demo.py", "tests/**/*.py", "template.json", "CITATION.cff", ".github/**/*.yml"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Mohamed Al-Qahiri and contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["*.md", "labels/**/*.md"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Mohamed Al-Qahiri and contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["NOTICE"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Mohamed Al-Qahiri and contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["DEMO-VALIDATION.json", "MANIFEST-SHA256.json", "examples/training-*.json", "examples/software-spike/*"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Mohamed Al-Qahiri and contributors"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["examples/plastics-literature-card.json"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Mohamed Al-Qahiri and contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
+

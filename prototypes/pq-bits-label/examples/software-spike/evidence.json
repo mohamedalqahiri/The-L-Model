@@ -1,0 +1,191 @@
+{
+  "schema_version": "pqbits-software-spike-0.1",
+  "tool": {
+    "name": "pqbits_git_spike",
+    "version": "0.1.0",
+    "runtime": "python-standard-library-plus-git",
+    "generative_ai_runtime": false
+  },
+  "repository": {
+    "name": "pqbits-demo",
+    "origin": null,
+    "working_tree_modified": false
+  },
+  "snapshots": {
+    "base": {
+      "requested_ref": "408d431b8e8108b60f250adbed3a4b6008e71ad4",
+      "commit": "408d431b8e8108b60f250adbed3a4b6008e71ad4",
+      "tree": "39611db5615edbfcd90eb017562a59d9634f6e02",
+      "author_declared_in_git": "PQ-Bits Demo",
+      "authored_at_declared_in_git": "2026-12-11T00:00:00Z",
+      "subject": "base"
+    },
+    "target": {
+      "requested_ref": "d2e27f16ccf6c13b6f3decc229ceebc64116c13f",
+      "commit": "d2e27f16ccf6c13b6f3decc229ceebc64116c13f",
+      "tree": "8c8a23f7ad4217942f35835d0251076bfac71785",
+      "author_declared_in_git": "PQ-Bits Demo",
+      "authored_at_declared_in_git": "2026-12-11T00:01:00Z",
+      "subject": "candidate"
+    },
+    "heldout": {
+      "requested_ref": "3907dea6cb3d040dc7c1092b2c49ef7114b60039",
+      "commit": "3907dea6cb3d040dc7c1092b2c49ef7114b60039",
+      "tree": "39611db5615edbfcd90eb017562a59d9634f6e02",
+      "author_declared_in_git": "PQ-Bits Demo",
+      "authored_at_declared_in_git": "2026-12-11T00:02:00Z",
+      "subject": "held-out removal"
+    }
+  },
+  "declared_claims": {
+    "declared_sources": [
+      {
+        "repository": "local",
+        "ref": "408d431b8e8108b60f250adbed3a4b6008e71ad4",
+        "relationship": "declared baseline"
+      }
+    ],
+    "candidate_contribution": {
+      "description": "Synthetic one-line functional change.",
+      "paths": [
+        "calc.py"
+      ]
+    }
+  },
+  "evidence": {
+    "changed_files": [
+      {
+        "status": "M",
+        "before": {
+          "path": "calc.py",
+          "size_bytes": 27,
+          "sha256": "dd46cb2f80fe2d22e284d503f04d3f7c6a66956a171eaa0e8d128e7e2dee5a0e"
+        },
+        "after": {
+          "path": "calc.py",
+          "size_bytes": 27,
+          "sha256": "f760ecee8d16c1da2171e50cb1143db3102e4f71e0e307d28c85331dd0a07306"
+        }
+      }
+    ],
+    "file_counts": {
+      "base": 3,
+      "target": 3,
+      "unchanged_paths": 2
+    },
+    "dependency_manifests": {
+      "base": [
+        {
+          "path": "requirements.txt",
+          "size_bytes": 50,
+          "sha256": "789b5f7e5a093eaedec62bc0099af57c8cbdc7277e24556d17185082cb539724"
+        }
+      ],
+      "target": [
+        {
+          "path": "requirements.txt",
+          "size_bytes": 50,
+          "sha256": "789b5f7e5a093eaedec62bc0099af57c8cbdc7277e24556d17185082cb539724"
+        }
+      ]
+    },
+    "source_resolution": {
+      "status": "supported_local_refs",
+      "sources": [
+        {
+          "repository": "local",
+          "ref": "408d431b8e8108b60f250adbed3a4b6008e71ad4",
+          "relationship": "declared baseline",
+          "local_resolution": "resolved",
+          "resolved_commit": "408d431b8e8108b60f250adbed3a4b6008e71ad4"
+        }
+      ]
+    },
+    "candidate_path_observation": {
+      "declared_paths": [
+        "calc.py"
+      ],
+      "changed_target_paths": [
+        "calc.py"
+      ],
+      "declared_paths_observed_changed": [
+        "calc.py"
+      ]
+    },
+    "tests": {
+      "base": {
+        "status": "failed",
+        "return_code": 1,
+        "argv": [
+          "python3",
+          "check.py"
+        ],
+        "stdout_tail": "",
+        "stderr_tail": ""
+      },
+      "target": {
+        "status": "passed",
+        "return_code": 0,
+        "argv": [
+          "python3",
+          "check.py"
+        ],
+        "stdout_tail": "",
+        "stderr_tail": ""
+      },
+      "heldout": {
+        "status": "failed",
+        "return_code": 1,
+        "argv": [
+          "python3",
+          "check.py"
+        ],
+        "stdout_tail": "",
+        "stderr_tail": ""
+      }
+    }
+  },
+  "stages": {
+    "declared_source": "recorded",
+    "admitted_provenance": "supported_local_refs",
+    "observed_uptake": "observed_change_set",
+    "heldout_effect": "supported_within_test_scope",
+    "retained_or_retired": "retained_effect_supported_within_test_scope"
+  },
+  "transformation_dimensions": {
+    "pre_transform_inheritance": {
+      "status": "recorded_baseline_snapshot",
+      "baseline_commit": "408d431b8e8108b60f250adbed3a4b6008e71ad4",
+      "baseline_tree": "39611db5615edbfcd90eb017562a59d9634f6e02"
+    },
+    "retained_post_transform_inheritance": {
+      "status": "not_quantitatively_estimated"
+    },
+    "new_design_contribution": {
+      "status": "declared_candidate_boundary",
+      "claim": {
+        "description": "Synthetic one-line functional change.",
+        "paths": [
+          "calc.py"
+        ]
+      },
+      "warning": "Changed paths do not by themselves prove a new design contribution."
+    },
+    "degradation_loss_or_synergy_gain": {
+      "status": "gain_observed_in_test_scope",
+      "warning": "This status is limited to the declared pass/fail test scope."
+    }
+  },
+  "limitations": [
+    "Local Git evidence does not prove historical causation or authorship.",
+    "Changed lines or files do not by themselves establish design originality or fair credit.",
+    "Held-out evidence is valid only for the supplied snapshot and test command.",
+    "The spike does not inspect submodules, remote repositories, signatures, or trusted timestamps.",
+    "No monetary entitlement or recognition weight is calculated."
+  ],
+  "integrity": {
+    "algorithm": "sha256",
+    "canonicalization": "sorted-key compact UTF-8 JSON excluding integrity",
+    "digest": "0144e35e8409fa6ab4524bf839af4692599490d754ad150ac2c3e588f707d794"
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "schema_version": "0.1",
+  "identity": {
+    "record_id": "urn:pqbits:literature:che-2026-mixed-plastics:record-v1",
+    "subject_id": "urn:pqbits:literature:che-2026-mixed-plastics",
+    "revision": 1,
+    "supersedes": null,
+    "predecessor_digest": null,
+    "issued_on": "2026-11-26",
+    "title": "بطاقة استخلاص أدبي: الاحتفاظ بالسلاسل وتحسين متانة خليط البلاستيك",
+    "record_kind": "literature_extraction"
+  },
+  "provenance": {
+    "design_sources": [],
+    "contributors": [
+      {
+        "agent": "Yizhen Che; Yuqi Wang; Bijie Li; Zhiqiang Niu",
+        "role": "مؤلفو الدراسة المصدر؛ لم يشاركوا في إنشاء هذه البطاقة ولم يعتمدوا PQ-Bits"
+      },
+      {
+        "agent": "ChatGPT / Codex",
+        "role": "استخلاص أولي لعدد محدود من البيانات المرجعية؛ غير معتمد من مؤلفي الدراسة"
+      }
+    ],
+    "attribution_estimates": [
+      {
+        "dimension": "design_inheritance",
+        "fraction": null,
+        "denominator": "مجموع إسهام التصميم في النسخة المحددة، بعد تعريف حدودها",
+        "method": "تصريح وأدلة ومراجعة لاحقة؛ لا يوجد تقدير معاير الآن",
+        "overlap_possible": true,
+        "evidence_refs": [],
+        "uncertainty": null,
+        "unknown_reason": "لم يجر تقدير أو اعتماد هذه النسبة"
+      },
+      {
+        "dimension": "design_addition",
+        "fraction": null,
+        "denominator": "مجموع إسهام التصميم في النسخة المحددة، بعد تعريف حدودها",
+        "method": "تصريح وأدلة ومراجعة لاحقة؛ لا يوجد تقدير معاير الآن",
+        "overlap_possible": true,
+        "evidence_refs": [],
+        "uncertainty": null,
+        "unknown_reason": "لم يجر تقدير أو اعتماد هذه النسبة"
+      },
+      {
+        "dimension": "effort",
+        "fraction": null,
+        "denominator": "إجمالي الجهد ضمن مهمة وفترة ووحدة جهد محددة لاحقًا",
+        "method": "تصريح وأدلة ومراجعة لاحقة؛ لا يوجد تقدير معاير الآن",
+        "overlap_possible": true,
+        "evidence_refs": [],
+        "uncertainty": null,
+        "unknown_reason": "لم يجر تقدير أو اعتماد هذه النسبة"
+      },
+      {
+        "dimension": "automated_role",
+        "fraction": null,
+        "denominator": "إجمالي دور الإنتاج الآلي في مخرج محدد وبمنهج يحدد لاحقًا",
+        "method": "تصريح وأدلة ومراجعة لاحقة؛ لا يوجد تقدير معاير الآن",
+        "overlap_possible": true,
+        "evidence_refs": [],
+        "uncertainty": null,
+        "unknown_reason": "لم يجر تقدير أو اعتماد هذه النسبة"
+      }
+    ],
+    "transformation_dimensions": {
+      "pre_transform_inheritance": null,
+      "retained_post_transform_inheritance": null,
+      "degradation_loss": null,
+      "enhancement_synergy_gain": null,
+      "note": "حقول بحثية غير معايرة، قد تتداخل ولا تجمع آليًا"
+    },
+    "acod": {
+      "N": null,
+      "U": null,
+      "E": null,
+      "R": null,
+      "H": null,
+      "confidence": "C0",
+      "design_gate": "needs_review",
+      "abundance_gate": "needs_review"
+    },
+    "realized_benefit": {
+      "value": null,
+      "status": "unknown",
+      "note": "سجل مستقل عن الأصل التاريخي؛ لا استحقاق مالي آلي"
+    }
+  },
+  "processing": {
+    "event_id": null,
+    "protocol_id": "doi:10.1038/s41467-026-79649-5",
+    "protocol_version": null,
+    "conditions": [
+      {
+        "id": "tested-materials",
+        "name": "مواد الخليط المختبر",
+        "value": "LDPE / HDPE / PP / PS؛ منتجات مستعملة مختارة وخليط معلوم؛ لا نفايات بلدية عشوائية",
+        "unit": "text",
+        "status": "reported",
+        "evidence_refs": [
+          "paper"
+        ],
+        "unknown_reason": null,
+        "uncertainty": null
+      }
+    ],
+    "accounting": null,
+    "metrics": [
+      {
+        "id": "processing-energy",
+        "name": "طاقة المعالجة لكل كغ منتج صالح",
+        "value": null,
+        "unit": "kWh/kg",
+        "status": "unknown",
+        "evidence_refs": [],
+        "unknown_reason": "لم يحدد أو يقس في هذا المثال",
+        "uncertainty": null
+      },
+      {
+        "id": "collection-to-product",
+        "name": "المردود من الجمع إلى المنتج",
+        "value": null,
+        "unit": "fraction",
+        "status": "unknown",
+        "evidence_refs": [],
+        "unknown_reason": "لم يحدد أو يقس في هذا المثال",
+        "uncertainty": null
+      },
+      {
+        "id": "throughput",
+        "name": "معدل المعالجة",
+        "value": null,
+        "unit": "kg/h",
+        "status": "unknown",
+        "evidence_refs": [],
+        "unknown_reason": "لم يحدد أو يقس في هذا المثال",
+        "uncertainty": null
+      },
+      {
+        "id": "lifecycle-impact",
+        "name": "الأثر البيئي لدورة الحياة",
+        "value": null,
+        "unit": null,
+        "status": "unknown",
+        "evidence_refs": [],
+        "unknown_reason": "لم يحدد أو يقس في هذا المثال",
+        "uncertainty": null
+      },
+      {
+        "id": "original-toughness",
+        "name": "متانة الخليط غير المعدل حتى الكسر",
+        "value": 0.5,
+        "unit": "MJ/m3",
+        "status": "reported",
+        "evidence_refs": [
+          "paper",
+          "si"
+        ],
+        "unknown_reason": null,
+        "uncertainty": "±0.1 SD؛ ثلاث عينات على الأقل"
+      },
+      {
+        "id": "first-toughness",
+        "name": "المتانة في أول تشكيل للمادة المعدلة",
+        "value": 11.3,
+        "unit": "MJ/m3",
+        "status": "reported",
+        "evidence_refs": [
+          "paper",
+          "si"
+        ],
+        "unknown_reason": null,
+        "uncertainty": "±2.4 SD؛ ثلاث عينات على الأقل"
+      },
+      {
+        "id": "fifth-toughness",
+        "name": "المتانة عند خامس تشكيل",
+        "value": 9.5,
+        "unit": "MJ/m3",
+        "status": "reported",
+        "evidence_refs": [
+          "si"
+        ],
+        "unknown_reason": null,
+        "uncertainty": "±1.2 SD؛ ثلاث عينات على الأقل"
+      }
+    ],
+    "next_cycle": {
+      "status": "not_physically_validated",
+      "notes": "أفادت الدراسة بإعادة تشكيل القطع المختبرة؛ لا يمنح ذلك ضمانًا لخليط آخر. طاقة امتصاص الكسر خاصية ميكانيكية وليست طاقة تشغيل عملية التدوير."
+    }
+  },
+  "evidence": [
+    {
+      "id": "paper",
+      "kind": "primary_publication",
+      "title": "Che et al. (20 Nov 2026), Chemical upcycling of mixed polyolefins via rapid C–H nitration",
+      "locator": "https://doi.org/10.1038/s41467-026-79649-5"
+    },
+    {
+      "id": "si",
+      "kind": "primary_supplement",
+      "title": "Supplementary Information, Table 3 and compression-molding methods",
+      "locator": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-79649-5/MediaObjects/41467_2026_79649_MOESM1_ESM.pdf"
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "entries": [],
+    "limitations": [
+      "فحص بنية السجل وحسابه لا يثبت صحة الوقائع أو أصالة التصميم أو مقدار النَّسَب.",
+      "هوية المصرح والمراجع غير موثقة آليًا؛ لا توقيع رقمي أو اعتماد مؤسسي في هذه النسخة.",
+      "بطاقة استخلاص مرجعي، ليست سجل دفعة مختبرية يملكه المشروع أو تكرارًا مستقلًا للدراسة.",
+      "المردود الكامل من الجمع إلى المنتج والطاقة الصناعية والكلفة والأثر البيئي غير محددة بهذه البطاقة؛ لا تستنتج من اختبار المتانة.",
+      "لا ينسب وزن كتلي أو نسبة عرفان إلى المؤلفين بسبب نسبة البوليمر في الخليط."
+    ]
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "canonicalization": "pqlabel-json-v1",
+    "digest": "e8deb0478cc8242e1e1dea0a910a5c4947667a1f5221f0fdf5c9db3094b4de6a"
+  }
+}

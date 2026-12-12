@@ -1,0 +1,69 @@
+{
+  "format_and_consistency": "passed",
+  "physical_validation": "not_performed",
+  "authorship_authentication": "not_performed",
+  "warnings": [],
+  "balances": [
+    null,
+    [
+      {
+        "component": "salt",
+        "unit": "g",
+        "input": 100.0,
+        "usable_product": 99.0,
+        "accounted_unrecovered": 1.0,
+        "unexplained_residual": 0.0,
+        "status": "balanced"
+      },
+      {
+        "component": "water",
+        "unit": "g",
+        "input": 900.0,
+        "usable_product": 882.0,
+        "accounted_unrecovered": 18.0,
+        "unexplained_residual": 0.0,
+        "status": "balanced"
+      }
+    ],
+    [
+      {
+        "component": "salt",
+        "unit": "g",
+        "input": 99.0,
+        "usable_product": 98.01,
+        "accounted_unrecovered": 0.99,
+        "unexplained_residual": -5.10702591327572e-15,
+        "status": "balanced"
+      },
+      {
+        "component": "water",
+        "unit": "g",
+        "input": 882.0,
+        "usable_product": 873.18,
+        "accounted_unrecovered": 8.82,
+        "unexplained_residual": 4.973799150320701e-14,
+        "status": "balanced"
+      }
+    ],
+    [
+      {
+        "component": "salt",
+        "unit": "g",
+        "input": 99.0,
+        "usable_product": 98.01,
+        "accounted_unrecovered": 0.99,
+        "unexplained_residual": -5.10702591327572e-15,
+        "status": "balanced"
+      },
+      {
+        "component": "water",
+        "unit": "g",
+        "input": 882.0,
+        "usable_product": 873.18,
+        "accounted_unrecovered": 8.82,
+        "unexplained_residual": 4.973799150320701e-14,
+        "status": "balanced"
+      }
+    ]
+  ]
+}

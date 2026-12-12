@@ -11,6 +11,7 @@
 * [ ] Integrate the *Rawlsian Mitigator* to filter low-complexity code duplication.
 
 Phase 3: PQ-Bits Recognition-Layer Pilot (Next 120 Days)
+* [x] Publish an initial offline Git evidence spike with a deterministic held-out fixture (`prototypes/pq-bits-label/`, v0.1.1).
 * [ ] Define a versioned schema for added and inherited design relationships and their evidence classes.
 * [ ] Build a prototype registry and lineage graph from two or three open-source software cases.
 * [ ] Evaluate whether an L2 ledger adds necessary auditability after validating the evidence model.

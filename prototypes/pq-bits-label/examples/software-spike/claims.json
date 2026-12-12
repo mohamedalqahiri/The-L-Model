@@ -1,0 +1,15 @@
+{
+  "declared_sources": [
+    {
+      "repository": "local",
+      "ref": "408d431b8e8108b60f250adbed3a4b6008e71ad4",
+      "relationship": "declared baseline"
+    }
+  ],
+  "candidate_contribution": {
+    "description": "Synthetic one-line functional change.",
+    "paths": [
+      "calc.py"
+    ]
+  }
+}
