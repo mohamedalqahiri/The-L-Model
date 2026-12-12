@@ -1,0 +1,231 @@
+{
+  "schema_version": "0.1",
+  "identity": {
+    "record_id": "urn:pqbits:demo:lot-003:record-v2",
+    "subject_id": "urn:pqbits:demo:lot-003",
+    "revision": 2,
+    "supersedes": "urn:pqbits:demo:lot-003:record-v1",
+    "predecessor_digest": "06b2669357bcab032316675f635c7a2f09e10161d2b4bb00e43b534947153d67",
+    "issued_on": "2026-11-26",
+    "title": "ليبل تدريب: تتبع المخرج إلى دورة حسابية ثانية",
+    "record_kind": "synthetic_training"
+  },
+  "provenance": {
+    "design_sources": [
+      {
+        "source_id": "urn:pqbits:demo:bookkeeping-protocol:v1",
+        "relation": "implements",
+        "status": "declared",
+        "evidence_refs": [
+          "fixture"
+        ]
+      }
+    ],
+    "contributors": [
+      {
+        "agent": "محمد القاهري",
+        "role": "صاحب إطار PQ-Bits وفرضية الليبل المرتبط بمعلومات المعالجة؛ لا ينسب إليه تنفيذ هذه الشيفرة"
+      },
+      {
+        "agent": "ChatGPT / Codex",
+        "role": "صياغة هذا الامتداد وتنفيذ النموذج والاختبارات وإعداد أمثلة العرض؛ يحتاج مراجعة بشرية",
+        "model_version": null
+      }
+    ],
+    "attribution_estimates": [
+      {
+        "dimension": "design_inheritance",
+        "fraction": null,
+        "denominator": "مجموع إسهام التصميم في النسخة المحددة، بعد تعريف حدودها",
+        "method": "تصريح وأدلة ومراجعة لاحقة؛ لا يوجد تقدير معاير الآن",
+        "overlap_possible": true,
+        "evidence_refs": [],
+        "uncertainty": null,
+        "unknown_reason": "لم يجر تقدير أو اعتماد هذه النسبة"
+      },
+      {
+        "dimension": "design_addition",
+        "fraction": null,
+        "denominator": "مجموع إسهام التصميم في النسخة المحددة، بعد تعريف حدودها",
+        "method": "تصريح وأدلة ومراجعة لاحقة؛ لا يوجد تقدير معاير الآن",
+        "overlap_possible": true,
+        "evidence_refs": [],
+        "uncertainty": null,
+        "unknown_reason": "لم يجر تقدير أو اعتماد هذه النسبة"
+      },
+      {
+        "dimension": "effort",
+        "fraction": null,
+        "denominator": "إجمالي الجهد ضمن مهمة وفترة ووحدة جهد محددة لاحقًا",
+        "method": "تصريح وأدلة ومراجعة لاحقة؛ لا يوجد تقدير معاير الآن",
+        "overlap_possible": true,
+        "evidence_refs": [],
+        "uncertainty": null,
+        "unknown_reason": "لم يجر تقدير أو اعتماد هذه النسبة"
+      },
+      {
+        "dimension": "automated_role",
+        "fraction": null,
+        "denominator": "إجمالي دور الإنتاج الآلي في مخرج محدد وبمنهج يحدد لاحقًا",
+        "method": "تصريح وأدلة ومراجعة لاحقة؛ لا يوجد تقدير معاير الآن",
+        "overlap_possible": true,
+        "evidence_refs": [],
+        "uncertainty": null,
+        "unknown_reason": "لم يجر تقدير أو اعتماد هذه النسبة"
+      }
+    ],
+    "transformation_dimensions": {
+      "pre_transform_inheritance": null,
+      "retained_post_transform_inheritance": null,
+      "degradation_loss": null,
+      "enhancement_synergy_gain": null,
+      "note": "حقول بحثية غير معايرة، قد تتداخل ولا تجمع آليًا"
+    },
+    "acod": {
+      "N": null,
+      "U": null,
+      "E": null,
+      "R": null,
+      "H": null,
+      "confidence": "C0",
+      "design_gate": "needs_review",
+      "abundance_gate": "needs_review"
+    },
+    "realized_benefit": {
+      "value": null,
+      "status": "unknown",
+      "note": "سجل مستقل عن الأصل التاريخي؛ لا استحقاق مالي آلي"
+    }
+  },
+  "processing": {
+    "event_id": "urn:pqbits:demo:event-002",
+    "protocol_id": "urn:pqbits:demo:bookkeeping-protocol",
+    "protocol_version": "1",
+    "conditions": [
+      {
+        "id": "process-definition",
+        "name": "نطاق العملية",
+        "value": "ميزان افتراضي للمكونات بلا محاكاة فصل مادي",
+        "unit": "text",
+        "status": "computed",
+        "evidence_refs": [
+          "fixture"
+        ],
+        "unknown_reason": null,
+        "uncertainty": null
+      }
+    ],
+    "accounting": {
+      "basis": "nonreacting_component_mass",
+      "unit": "g",
+      "tolerance": 1e-08,
+      "component_scope": "الماء والملح فقط؛ الغياب يعني عدم وجود المكون المصرح به، والمجهول يمثل null",
+      "scope_justification": "تمرين حسابي بلا تفاعل أو آلية فصل فيزيائية محددة",
+      "inputs": [
+        {
+          "stream_id": "feed-002",
+          "source_record": "urn:pqbits:demo:lot-002:record-v1",
+          "source_stream": "lot-002",
+          "components": {
+            "water": 882.0,
+            "salt": 99.0
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "stream_id": "lot-003",
+          "disposition": "usable_product",
+          "components": {
+            "water": 873.18,
+            "salt": 98.01
+          }
+        },
+        {
+          "stream_id": "accounted-002",
+          "disposition": "accounted_unrecovered",
+          "components": {
+            "water": 8.82,
+            "salt": 0.99
+          }
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "id": "processing-energy",
+        "name": "طاقة المعالجة لكل كغ منتج صالح",
+        "value": null,
+        "unit": "kWh/kg",
+        "status": "unknown",
+        "evidence_refs": [],
+        "unknown_reason": "لم يحدد أو يقس في هذا المثال",
+        "uncertainty": null
+      },
+      {
+        "id": "collection-to-product",
+        "name": "المردود من الجمع إلى المنتج",
+        "value": null,
+        "unit": "fraction",
+        "status": "unknown",
+        "evidence_refs": [],
+        "unknown_reason": "لم يحدد أو يقس في هذا المثال",
+        "uncertainty": null
+      },
+      {
+        "id": "throughput",
+        "name": "معدل المعالجة",
+        "value": null,
+        "unit": "kg/h",
+        "status": "unknown",
+        "evidence_refs": [],
+        "unknown_reason": "لم يحدد أو يقس في هذا المثال",
+        "uncertainty": null
+      },
+      {
+        "id": "lifecycle-impact",
+        "name": "الأثر البيئي لدورة الحياة",
+        "value": null,
+        "unit": null,
+        "status": "unknown",
+        "evidence_refs": [],
+        "unknown_reason": "لم يحدد أو يقس في هذا المثال",
+        "uncertainty": null
+      }
+    ],
+    "next_cycle": {
+      "status": "not_physically_validated",
+      "notes": "تحتاج صلاحية إعادة الاستخدام إلى مادة وعملية وشروط وقياسات محددة؛ السجل لا يمنح هذه الصلاحية تلقائيًا."
+    }
+  },
+  "evidence": [
+    {
+      "id": "fixture",
+      "kind": "synthetic_fixture",
+      "title": "أرقام تدريب افتراضية من منشئ الأمثلة — ليست نتائج فصل",
+      "locator": "../make_examples.py"
+    }
+  ],
+  "review": {
+    "status": "corrected",
+    "entries": [
+      {
+        "reviewer": "مراجع تجريبي افتراضي — ليس شخصًا حقيقيًا",
+        "status": "corrected",
+        "recorded_on": "2026-11-26",
+        "comment": "توضيح عرضي: وصف usable_product تسمية محاسبية داخل المثال ولا يثبت جودة مادية أو صلاحية استعمال.",
+        "evidence_refs": []
+      }
+    ],
+    "limitations": [
+      "فحص بنية السجل وحسابه لا يثبت صحة الوقائع أو أصالة التصميم أو مقدار النَّسَب.",
+      "هوية المصرح والمراجع غير موثقة آليًا؛ لا توقيع رقمي أو اعتماد مؤسسي في هذه النسخة.",
+      "كل كتلة ومعامل استرداد هنا افتراضي غير معاير؛ لا حدود احتمال واقعية، ولا برهان على فصل الماء والملح أو إعادة تركيبهما."
+    ]
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "canonicalization": "pqlabel-json-v1",
+    "digest": "9cbea915e6a8f209188f87dd8b69ccfe297c67ae1b2327f71af83d8f31c4b488"
+  }
+}

@@ -1,0 +1,17 @@
+# PQ-Bits Label: an offline prototype for evidence-aware reuse records
+
+Status: open-licensed release candidate 0.1.1, 11 December 2026, based on the runnable 26 November proof of concept. Repository publication is pending. No external institution has adopted or reviewed this prototype.
+
+Research outputs and recycled materials may be reused without carrying a usable record of their sources, processing history, uncertainty, or contribution claims. PQ-Bits Label tests a bounded response: a versioned sidecar record that connects design provenance and material/process information while preserving the distinction between them.
+
+The present implementation runs offline using the Python standard library. It reads structured records, renders Arabic labels, checks declared evidence links and whole-stream transfers, distinguishes accounted unrecovered streams from unexplained balance residuals, and preserves corrections as new versions. It contains synthetic water/salt bookkeeping examples and a clearly marked literature-extraction card for a mixed-plastics study. It stores design, effort, and automated-tool attribution estimates separately, with explicit denominators, uncertainty and review; it does not infer fair shares or financial entitlements.
+
+An additional technical spike now exercises the same conservative evidence principle on software history. Given a local Git repository, baseline, candidate and optional held-out commits, the offline command records commit/tree identifiers, changed-path content hashes, dependency manifests, declared sources and a caller-supplied test result. A deterministic synthetic fixture demonstrates a failing baseline, passing candidate and failing held-out removal while leaving the source repository unchanged. This is evidence of a bounded functional effect in the supplied test scope, not proof of design originality, authorship, legal ownership or entitlement.
+
+These demonstrations establish software behavior only. They do not validate chemical separation, identify material composition, establish design originality, demonstrate energy savings, or prove universal recycling. Hashes compare record content; they do not authenticate laboratory reality or authorship. Git evidence is local and does not by itself establish historical causation. PROV-O, SPDX and product-passport mappings are candidate development directions, not completed standards compliance.
+
+The next bounded study would define a minimal process-specific field set with a domain specialist and test whether an independent reader can identify sample history, missing information, reuse conditions, and attribution uncertainty from the record. Later physical work would require a laboratory partner and separately agreed validation. A grant or in-kind partner could cover expert review, usability work, institutional hosting, and a small workflow pilot. No required personal cash contribution, paid API, or paid hosting is assumed for the baseline.
+
+The original PQ-Bits framework is by Mohamed Al-Qahiri. This implementation, examples, tests and documentation were prepared with ChatGPT/Codex and require human review. Material-process fields are an experimental extension of the existing provenance framework, not a validated allocation mechanism or a calibration of the full L Model.
+
+Software, tests and the machine-readable template are released under Apache-2.0; documentation under CC BY 4.0; and synthetic demonstration data under CC0 1.0. The license allocation and AI-assistance disclosure are included in the package.

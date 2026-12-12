@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use PQ-Bits Label, please cite this software and its project author."
+title: "PQ-Bits Label"
+type: software
+version: 0.1.1
+date-released: 2026-12-11
+authors:
+  - family-names: "Al-Qahiri"
+    given-names: "Mohamed"
+license: Apache-2.0
+abstract: >-
+  An offline, evidence-aware sidecar record demonstrator for preserving design
+  provenance, material and process information, uncertainty, and review history.
+keywords:
+  - provenance
+  - open source
+  - evidence
+  - attribution
+  - software supply chain
+

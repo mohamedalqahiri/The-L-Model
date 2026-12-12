@@ -41,6 +41,7 @@ This open-source protocol integrates:
 | Document | Purpose |
 |----------|----------|
 | [PQ-Bits Concept Note](PQ-Bits–concept–note.md) | Current research definition of the design-lineage and persistent-recognition layer |
+| [PQ-Bits Label technical spike](prototypes/pq-bits-label/README.md) | Offline evidence prototype, deterministic Git fixture, tests, and bounded interpretation |
 | [WHITEPAPER.md](WHITEPAPER.md) | Institutional and political architecture of Creatocracy and GBG |
 | [ECONOMIC-THEORY.md](ECONOMIC-THEORY.md) | Mathematical foundations and PROSUM.A function |
 | [TECHNICAL-APPENDICES.md](TECHNICAL-APPENDICES.md) | Smart contracts, algorithms, and implementation details |
@@ -89,6 +90,8 @@ Source Code & Simulations: Licensed under PolyForm Noncommercial License 1.0.0.
 Core Principle: All derivatives must remain non-commercial, open-source, and attributed to Dr. Mohamed Al-Qahiri.
 
 Specific file exception: [`PQ-Bits–concept–note.md`](PQ-Bits–concept–note.md) is separately licensed under CC BY-SA 4.0, as stated in that file. This exception does not change the general licences above for the rest of the L-Model repository.
+
+Prototype exception: [`prototypes/pq-bits-label/`](prototypes/pq-bits-label/) follows its own per-path open-license allocation: Apache-2.0 for code, CC BY 4.0 for documentation, and CC0 1.0 for synthetic/generated demo data. See its `REUSE.toml` and `LICENSE-MIGRATION.md`.
 
 ## النسخة العربية
 

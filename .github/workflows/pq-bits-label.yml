@@ -1,0 +1,40 @@
+name: pq-bits-label-verify
+
+on:
+  push:
+    paths:
+      - "prototypes/pq-bits-label/**"
+      - ".github/workflows/pq-bits-label.yml"
+  pull_request:
+    paths:
+      - "prototypes/pq-bits-label/**"
+      - ".github/workflows/pq-bits-label.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    defaults:
+      run:
+        working-directory: prototypes/pq-bits-label
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run automated tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Validate bundled records
+        run: >-
+          python3 pqlabel.py validate
+          examples/training-cycle-1.json
+          examples/training-cycle-2.json
+          examples/training-cycle-2-revision.json
+          examples/plastics-literature-card.json
+      - name: Rebuild deterministic software spike demo
+        run: python3 make_git_spike_demo.py --out "$RUNNER_TEMP/software-spike"

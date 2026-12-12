@@ -23,3 +23,17 @@ All programmatic code, scripts, Python simulations, database architectures, and 
 
 ## 💼 Sovereign & Enterprise Integration
 Exceptional commercial licensing, private deployment, or sovereign institutional integrations are strictly restricted. Such implementations are handled exclusively via independent, sovereign-level bilateral agreements.
+
+
+---
+
+## 3. Explicit PQ-Bits Label Prototype Exception
+
+The repository-wide terms above do **not** apply to files under `prototypes/pq-bits-label/`. That directory is separately licensed by artifact class:
+
+* software, tests, machine-readable templates, and workflow configuration: **Apache License 2.0**;
+* documentation and human-readable labels: **Creative Commons Attribution 4.0 International (CC BY 4.0)**;
+* synthetic and generated demonstration data: **CC0 1.0 Universal**;
+* the literature-extraction example: **CC BY 4.0** for the project's original selection, arrangement, and annotations, without relicensing third-party publications.
+
+The precise path allocation and complete license texts are in `prototypes/pq-bits-label/REUSE.toml` and `prototypes/pq-bits-label/LICENSES/`. This exception controls if it conflicts with Sections 1 or 2 above.
